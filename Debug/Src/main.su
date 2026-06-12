@@ -1,0 +1,6 @@
+../Src/main.c:59:6:EkranaHarfYaz	16	static
+../Src/main.c:65:6:EkranaYaziYaz	16	static
+../Src/main.c:73:10:SensorOku	16	static
+../Src/main.c:83:10:SesSiddetiOku	32	static
+../Src/main.c:104:6:KronometreKur	4	static
+../Src/main.c:115:5:main	144	static
